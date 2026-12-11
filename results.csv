@@ -1,0 +1,3 @@
+pipeline,hit_rate_at_3,mrr,answer_correctness,faithfulness,refusal_rate
+A. Naive RAG Baseline (Top-3 Dense),1.0,0.9444,0.8289,1.0,1.0
+B. Required Pipeline (Hybrid BM25+Dense+RRF),1.0,1.0,0.8319,1.0,1.0
